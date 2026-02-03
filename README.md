@@ -1,7 +1,7 @@
-# CodeAlpha_DataAnalysticsprojects_ArpitSingh
+#Retail_Sales_Analysis
 
 
-📊 Exploratory Data Analysis (EDA) & Data Visualization Project
+📊 Machine Learing(ML) and Data Analytics Project 
 Unlocking insights from data through deep exploration and powerful visuals!
 
 This project demonstrates how to transform raw industry data into meaningful business intelligence using EDA and interactive dashboards. It is designed for analysts, data scientists, and anyone who wants to master data storytelling.
@@ -16,8 +16,6 @@ Identifying trends, correlations, and hidden patterns
 Hypothesis testing and actionable insights
 
 Engaging Data Visualizations:
-
-Interactive dashboards with Tableau/Power BI
 
 Stunning visuals with Matplotlib, Seaborn, and Plotly
 
